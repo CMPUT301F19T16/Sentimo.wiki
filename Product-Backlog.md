@@ -1,3 +1,4 @@
+
 ## User stories detailing rationale below.
 ### Moods
 [US 01.01.01](#01.01.01) <br/>
@@ -98,7 +99,7 @@
 |<h3 id="04.01.01"> | |
   | --- | --- |
   | **User Story ID** | US 04.01.01 |
-  | **Description** | As a participant, I want to view as a list mymood history, sorted by date and time, in reverse chronologicalorder (most recent coming first).|
+  | **Description** | As a participant, I want to view as a list mymood history, sorted by date and time, in reverse chronological order (most recent coming first).|
   | **Story points** | |
   | **Risk level** | |
 
@@ -115,42 +116,42 @@
   | --- | --- |
   | **User Story ID** | US 05.01.01 |
   | **Description** | As a participant, I want to ask another participant to follow their most recent mood event.|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Story points** | 3 |
+  | **Risk level** | low |
 
 |<h3 id="05.02.01"> | |
   | --- | --- |
   | **User Story ID** | US 05.02.01 |
   | **Description** | As a participant, I want to grant another participant permission to follow my most recent mood event.|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Story points** | 3 |
+  | **Risk level** | low |
 
 |<h3 id="05.03.01"> | |
   | --- | --- |
   | **User Story ID** | US 05.03.01 |
-  | **Description** | As a participant, I want to view as a list the most recent mood events of the other participants I am grantedto follow, sorted by date and time, in reverse chronological order (most recent coming first).|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Description** | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).|
+  | **Story points** | 5 |
+  | **Risk level** | medium |
 
 ### Geolocation and Maps
 
 |<h3 id="06.01.01"> | |
   | --- | --- |
   | **User Story ID** | US 06.01.01 |
-  | **Description** | As a participant, I want to optionally attachmy current location to a mood event.|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Description** | As a participant, I want to optionally attach my current location to a mood event.|
+  | **Story points** | 3 |
+  | **Risk level** | medium |
 
 |<h3 id="06.02.01"> | |
   | --- | --- |
   | **User Story ID** | US 06.02.01 |
   | **Description** | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Story points** | 5 |
+  | **Risk level** | medium|
 
 |<h3 id="06.03.01"> | |
   | --- | --- |
   | **User Story ID** | US 06.03.01 |
   | **Description** | As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Story points** | 8 |
+  | **Risk level** | medium |
