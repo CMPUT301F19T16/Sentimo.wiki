@@ -1,4 +1,4 @@
-## will add images later
+## User Interface Mockups (uses Figma)
 ![Login Screen](https://user-images.githubusercontent.com/35273470/66731448-a8303900-ee14-11e9-8dcf-6f0b22a8fe4e.PNG)
 ![Create Account Screen](https://user-images.githubusercontent.com/35273470/66731458-b41bfb00-ee14-11e9-869e-66b8a9ac373f.PNG)
 
