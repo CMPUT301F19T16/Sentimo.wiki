@@ -33,21 +33,27 @@
   | **User Story ID** | US 01.01.01 |
   | **Description** | As a participant, I want to add a mood event to my mood history, each event with the current date and time, arequired emotional state, optional reason, and optional social situation.|
   | **Story points** | |
+3
   | **Risk level** | |
+Low
 
 |<h3 id="01.02.01"> | |
   | --- | --- |
   | **User Story ID** | US 01.02.01 |
-  | **Description** | As a participant, I want consistent emoticonsand colors to depict and distinguish the emotional states in any view.|
+  | **Description** | As a participant, I want consistent emoticon sand colors to depict and distinguish the emotional states in any view.|
   | **Story points** | |
+5
   | **Risk level** | |
+Medium
 
 |<h3 id="01.03.01"> | |
   | --- | --- |
   | **User Story ID** | US 01.03.01 |
-  | **Description** | As a participant, I want to view a given moodevent and all its available details.|
+  | **Description** | As a participant, I want to view a given mood event and all its available details.|
   | **Story points** | |
+5
   | **Risk level** | |
+Low
 
 |<h3 id="01.04.01"> | |
   | --- | --- |
