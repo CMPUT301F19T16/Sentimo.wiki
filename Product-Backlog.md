@@ -32,42 +32,36 @@
   | --- | --- |
   | **User Story ID** | US 01.01.01 |
   | **Description** | As a participant, I want to add a mood event to my mood history, each event with the current date and time, arequired emotional state, optional reason, and optional social situation.|
-  | **Story points** | |
-3
-  | **Risk level** | |
-Low
+  | **Story points** | 3 |
+  | **Risk level** | Low |
 
 |<h3 id="01.02.01"> | |
   | --- | --- |
   | **User Story ID** | US 01.02.01 |
   | **Description** | As a participant, I want consistent emoticon sand colors to depict and distinguish the emotional states in any view.|
-  | **Story points** | |
-5
-  | **Risk level** | |
-Medium
+  | **Story points** |5 |
+  | **Risk level** | Medium |
 
 |<h3 id="01.03.01"> | |
   | --- | --- |
   | **User Story ID** | US 01.03.01 |
   | **Description** | As a participant, I want to view a given mood event and all its available details.|
-  | **Story points** | |
-5
-  | **Risk level** | |
-Low
+  | **Story points** | 6 |
+  | **Risk level** | Low |
 
 |<h3 id="01.04.01"> | |
   | --- | --- |
   | **User Story ID** | US 01.04.01 |
   | **Description** | As a participant, I want to edit the details of a given mood event of mine.|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Story points** | 6 |
+  | **Risk level** | Low |
 
 |<h3 id="01.05.01"> | |
   | --- | --- |
   | **User Story ID** | US 01.05.01 |
   | **Description** | As a participant, I want to delete a given mood event of mine.|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Story points** | 5|
+  | **Risk level** | Medium |
 
 ### Other Mood Details
 
@@ -75,8 +69,8 @@ Low
   | --- | --- |
   | **User Story ID** | US 02.01.01 |
   | **Description** | As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).|
-  | **Story points** | |
-  | **Risk level** | |
+  | **Story points** | 2|
+  | **Risk level** | Low|
 
 |<h3 id="02.02.01"> | |
   | --- | --- |
