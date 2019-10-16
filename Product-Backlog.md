@@ -83,7 +83,7 @@
   | --- | --- |
   | **User Story ID** | US 02.03.01 |
   | **Description** | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd so that I can categorize mood events into distinct subsets based on social situation.|
-  | **Story points** | 4|
+  | **Story points** | 6|
   | **Risk level** | Low |
 
 ### Profile
