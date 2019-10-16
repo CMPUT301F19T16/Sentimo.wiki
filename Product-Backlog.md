@@ -38,7 +38,7 @@
 |<h3 id="01.02.01"> | |
   | --- | --- |
   | **User Story ID** | US 01.02.01 |
-  | **Description** | As a participant, I want consistent emoticon sand colors to depict and distinguish the emotional states in any view so that the information is easier to read and notice trends in.|
+  | **Description** | As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view so that the information is easier to read and observe trends.|
   | **Story points** |5 |
   | **Risk level** | Medium |
 
