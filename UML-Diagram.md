@@ -1,1 +1,1 @@
-![uml_diagram](https://user-images.githubusercontent.com/55964018/66787712-ecb5e600-eea1-11e9-9f9b-f8f794d4129f.png)
+![uml_diagram](https://raw.githubusercontent.com/CMPUT301F19T16/Sentimo/master/Doc/UML_Diagram.png)
