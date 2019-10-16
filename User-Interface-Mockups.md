@@ -65,4 +65,5 @@
 ![Friend Search Error Fragment](https://user-images.githubusercontent.com/35273470/66731800-62747000-ee16-11e9-98f6-39b2b5c25c37.PNG)
 
 ***
+[Figma Diagram](https://www.figma.com/file/P1LnJsHVoDxSaGwUrnWdXp/Sentimo?node-id=0%3A1)
 
