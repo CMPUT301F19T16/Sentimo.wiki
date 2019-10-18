@@ -1,9 +1,9 @@
-### Project Part 2 -- Preparation
+## Project Part 2 -- Preparation
 
-dsavrtka
+#### dsavrtka
 * Storyboard
 * User Interface Mockups
-mdhawan
+#### mdhawan
 * Storyboard
 * User Interface Mockups
 sicong
