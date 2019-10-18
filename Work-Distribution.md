@@ -6,12 +6,12 @@
 #### mdhawan
 * Storyboard
 * User Interface Mockups
-sicong
+#### sicong
 * Product Backlog
-jingchao
+#### jingchao
 * UML Diagram
-cmgramli
+#### cmgramli
 * UML Diagram
-ssherloc
+#### ssherloc
 * Product Backlog
 * Glossary
