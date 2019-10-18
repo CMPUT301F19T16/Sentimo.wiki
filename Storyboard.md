@@ -54,9 +54,8 @@
 ![US 050101 Pathway](https://user-images.githubusercontent.com/35273470/67060311-67d50180-f119-11e9-8832-d3f94895710b.PNG)
 
 ***
-
-![US 050201 Pathway](https://user-images.githubusercontent.com/35273470/67060319-6e637900-f119-11e9-8a08-0934b4d2211e.PNG)
 ![US 050201](https://user-images.githubusercontent.com/35273470/67060320-6e637900-f119-11e9-9379-b9a23bfb6052.PNG)
+![US 050201 Pathway](https://user-images.githubusercontent.com/35273470/67060319-6e637900-f119-11e9-8a08-0934b4d2211e.PNG)
 
 ***
 ![US 050301 Pathway](https://user-images.githubusercontent.com/35273470/67060329-7a4f3b00-f119-11e9-961f-4bf93d365248.PNG)
