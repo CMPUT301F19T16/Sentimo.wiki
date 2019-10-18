@@ -140,8 +140,8 @@
   | --- | --- |
   | **User Story ID** | US 06.01.01 |
   | **Description** | As a participant, I want to optionally attach my current location to a mood event so that I can know where I am having a specific mood event.|
-  | **Story points** | 3 |
-  | **Risk level** | Medium |
+  | **Story points** | 7 |
+  | **Risk level** | High |
 
 |<h3 id="06.02.01"> | |
   | --- | --- |
