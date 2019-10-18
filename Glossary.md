@@ -30,7 +30,7 @@ A reverse chronological order list of the Mood Events for the current logged in 
 An emotion of the User associated with a particular Mood Event and Emoticon. Possible Emotional States are happy, sad, mad, love, anxious, confident, sleepy, and embarrassed.
 
 ### Emoticon
-A visual representation of an Emotional State.
+A visual representation of an Emotional State, with a consistent image and color for each Emotional State.
 
 ### Social Situation
 An optional description of the social conditions relating to a Mood Event. Allowed values are alone, with one other person, with two to several people, or with a crowd.
@@ -44,14 +44,11 @@ An optional picture associated with a Mood Event.
 ### Location
 An optional longitude and latitude associated with a Mood Event.
 
-
 ### Self Map
+A map that displays the Locations of all of a User's Mood Events that have a Location.
 
 ### Filter
-
-
-# Editing Mood Events
----
+To only display Mood Events with a particular Emotional State, as selected by the User.
 
 ### Edit
 Changing the information of a pre-existing Mood Event.
