@@ -1,6 +1,6 @@
 Welcome to the Sentimo wiki!
 
-[Glossary](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Glossary)
+[Glossary](https://github.com/CMPUT301F19T16/Sentimo/wiki/Glossary)
 
 [Product Backlog](https://github.com/CMPUT301F19T16/Sentimo/wiki/Product-Backlog)
 
