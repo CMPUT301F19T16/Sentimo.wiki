@@ -27,7 +27,15 @@ A personal recording of a specific emotion experienced by a user with a required
 A reverse chronological list of the Mood Events for the current User that displays the date, time, and emotional state.
 
 ### Emotional State
-An emotion of the User associated with a particular Mood Event and Emoticon. Possible Emotional States are happy, sad, mad, love, anxious, confident, sleepy, and embarrassed.
+An emotion of the User associated with a particular Mood Event and Emoticon. Possible Emotional States are happy, sad, mad, loving, anxious, confident, sleepy, and embarrassed. The chosen emotions are largely based on Robert Plutchik's emotional model (https://upload.wikimedia.org/wikipedia/commons/a/ad/Plutchik_Dyads.svg) with the following correspondence:
+Happy: Joy
+Sad: Sadness
+Mad: Anger
+Loving: Trust
+Anxious: Fear
+Confident: Anticipation
+Embarrassed: Surprise
+Sleepy was substituted for Disgust as it is likely a more common feeling Users will experience.
 
 ### Emoticon
 A visual representation of an Emotional State, with a consistent image and color for each Emotional State.
