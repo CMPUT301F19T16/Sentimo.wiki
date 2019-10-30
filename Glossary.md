@@ -91,5 +91,6 @@ Allow another User to Follow the current User's most recent mood event.
 A map that displays the location of Friend Mood Events and the corresponding Friend username for any Followed Friends most recent Mood Events with a Location.
 
 
-# [License](https://github.com/CMPUT301F19T16/Sentimo/blob/master/LICENSE)
+# [License]
+Sentimo uses the MIT License found [here](https://github.com/CMPUT301F19T16/Sentimo/blob/master/LICENSE).
 
