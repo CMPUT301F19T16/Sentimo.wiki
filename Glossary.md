@@ -94,3 +94,10 @@ A map that displays the location of Friend Mood Events and the corresponding Fri
 # License
 Sentimo uses the MIT License found [here](https://github.com/CMPUT301F19T16/Sentimo/blob/master/LICENSE).
 
+# Competing Products
+[Daylio](https://daylio.webflow.io/)
+
+[MoodKit](https://www.thriveport.com/products/moodkit/)
+
+[Worry Watch](https://worrywatch.com/)
+
