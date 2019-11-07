@@ -1,5 +1,7 @@
 ## User Interface Mockups (uses Figma)
 
+![Screenshot_1573089684](https://user-images.githubusercontent.com/46555841/68352128-b3e4e780-00c2-11ea-8d0d-38531f421742.png)
+
 ![LOGIN SCREEN FINISHED](https://user-images.githubusercontent.com/35273470/67068580-c14c2900-f137-11e9-9b1c-e4ff8f3a064f.PNG)
 
 
