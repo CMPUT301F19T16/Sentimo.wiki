@@ -15,3 +15,14 @@
 #### ssherloc
 * Product Backlog
 * Glossary
+## Project Part 3 -- Half-Way Checkpoint
+### dsavrtka
+* Testing
+### mdhawan
+* Testing
+### sicong
+* Testing
+### jingchao
+* Testing
+### cmgramli
+* Testing
