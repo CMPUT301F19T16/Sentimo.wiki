@@ -77,5 +77,5 @@
 
 ***
 
-
+[Doc2.docx](https://github.com/CMPUT301F19T16/Sentimo/files/3817485/Doc2.docx)
 
