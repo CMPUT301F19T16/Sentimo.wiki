@@ -18,7 +18,12 @@
 ## Project Part 3 -- Half-Way Checkpoint
 #### dsavrtka
 * Testing
+* Documentation
 * User Stories - 
+** US 01.02.01
+** US 04.02.01
+* Starting implementation of Add Mood, Edit Mood, Main Screen, and ListView
+* Filter implementation, and Adding Images and Colours.
 #### mdhawan
 * Layout files
 * Updating wiki - storyboards, User Interface Mockups, Sprint Review document
