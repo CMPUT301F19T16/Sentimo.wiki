@@ -29,7 +29,7 @@ Incomplete:
 Completed Story Points: ~15
 
 
-Sprint #2 (October 28 - November 4)
+### Sprint #2 (October 28 - November 4)
 * Group meeting - October 30, 2019
 * Demoed simple add and edit functionality
 * Planning and next distribution of work to all members
@@ -57,7 +57,7 @@ Incomplete:
 
 Completed Story Points: ~14
 
-Sprint #3 (November 4 - November 8)
+### Sprint #3 (November 4 - November 8)
 * Group meeting November 6, 2019
 * Demoed completed user stories for Project Part 3
 * Planning and distribution of remaining testing, documentation
