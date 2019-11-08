@@ -5,10 +5,27 @@ Sprint 1 (October 21 - October 28)
 * Agreed upon user stories to be completed by the end of Project Part 3
 * Planning and initial distribution of work
 Assigned Tasks:
-US 01.01.01 - adding Mood with date, time, emotion, text reason, situation to the Firebase Database
-US 01.03.01 - view full details for a Mood stored in the Firebase Database
-US 01.04.01 - edit Mood details and store changes in the Firebase Database
-US 02.03.01 - specify social situation for Mood
+* US 01.01.01 - adding Mood with date, time, emotion, text reason, situation to the Firebase Database
+* US 01.03.01 - view full details for a Mood stored in the Firebase Database
+* Application Side: Scott, Devon, Cody
+* Firebase Side: Sicong, Jingchao
+* US 01.04.01 - edit Mood details and store changes in the Firebase Database
+* Application Side: Scott, Devon, Cody
+* Firebase Side: Sicong, Jingchao
+* US 02.03.01 - specify social situation for Mood
+* Application Side: Scott, Devon, Cody
+* Firebase Side: Sicong, Jingchao
+* Corresponding Layout Files for specified User Stories - Mahima
+
+Sprint 1 Assessment:
+Completed:
+* Firebase add and edit work
+* Social situation and Emotion selection work
+* Initial layout files with functional infrastructure
+Incomplete:
+* Firebase delete and UI delete methods
+* Reason text specification
+* Data validation
 
 Sprint 2 (October 28 - November 4)
 * Group meeting - October 30, 2019
