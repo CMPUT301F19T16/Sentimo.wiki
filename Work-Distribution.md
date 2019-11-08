@@ -17,7 +17,7 @@
 * Glossary
 ## Project Part 3 -- Half-Way Checkpoint
 #### dsavrtka
-* Testing
+* Testing - Emotion and MoodList
 * Documentation
 * User Stories - 
 ** US 01.02.01
