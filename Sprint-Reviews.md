@@ -11,7 +11,7 @@ Assigned Tasks:
 * US 01.04.01 - edit Mood details and store changes in the Firebase Database (Application : Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * US 02.03.01 - specify social situation for Mood (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * Corresponding Layout Files for assigned User Stories (Mahima)
-* Planned Story Points: 
+* Assigned Story Points: 21
 
 Sprint 1 Assessment:
 
@@ -23,23 +23,25 @@ Completed:
 Incomplete:
 * Firebase delete and UI delete methods
 * Reason text specification
-* Data validation
+* Data Validation
+* Partial documentation and testing
 
-Completed Story Points: ~
+Completed Story Points: ~15
 
 
 Sprint 2 (October 28 - November 4)
 * Group meeting - October 30, 2019
 * Demoed simple add and edit functionality
 * Planning and next distribution of work to all members
-* Assigned Tasks
+
+Assigned Tasks
 * US 01.02.01 - consistent emotion styling and colouring (Devon and Mahima)
 * US 01.05.01 - mood deletion from Firebase database (Application: Devon, Scott, Cody; Firebase: Sicong, Jingchao)
 * US 04.01.01 - chronological sorting of Mood list (Sicong, Jingchao)
 * US 04.02.01 - mood filtering (Cody, Devon, Scott)
 * Finalized Layout Files (Mahima)
 
-Assigned Story Points: 
+Assigned Story Points: 19
 
 Completed:
 
@@ -47,7 +49,7 @@ Incomplete:
 Mood Filtering
 Full Testing and Documentation of Components
 
-Completed Story Points:
+Completed Story Points: ~15
 
 Sprint 3 (November 4 - November 8)
 * Group meeting November 6, 2019
