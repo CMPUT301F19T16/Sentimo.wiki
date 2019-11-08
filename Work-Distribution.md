@@ -20,9 +20,8 @@
 * Testing
 * Documentation
 * User Stories - 
-US 01.02.01,
-US 04.02.01,
-* help with US 01.01.01, US 01.03.01, 01.04.01
+** US 01.02.01
+** US 04.02.01
 * Starting implementation of Add Mood, Edit Mood, Main Screen, and ListView
 * Filter implementation, and Adding Images and Colours.
 #### mdhawan
@@ -41,3 +40,6 @@ US 04.02.01,
 #### ssherloc
 * Testing
 * User Stories - 
+* US 01.03.01
+* US 01.04.01
+* US 02.03.01
