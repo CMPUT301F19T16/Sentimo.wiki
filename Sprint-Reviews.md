@@ -1,4 +1,4 @@
-Project 3 Sprint Review
+# Project Part 3 Sprint Review
 
 Sprint 1 (October 21 - October 28)
 * Group meeting - October 23, 2019
