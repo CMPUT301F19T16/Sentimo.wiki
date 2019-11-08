@@ -5,7 +5,7 @@ Sprint 1 (October 21 - October 28)
 * Agreed upon user stories to be completed by the end of Project Part 3
 * Planning and initial distribution of work
 
-Assigned Tasks:
+Assigned Tasks and Assignees:
 * US 01.01.01 - adding Mood with date, time, emotion, text reason, situation to the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * US 01.03.01 - view full details for a Mood stored in the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * US 01.04.01 - edit Mood details and store changes in the Firebase Database (Application : Scott, Devon, Cody; Firebase: Sicong, Jingchao)
