@@ -31,6 +31,7 @@
 #### cmgramli
 * Testing
 * User Stories - 
+* Updating UML
 #### ssherloc
 * Testing
 * User Stories - 
