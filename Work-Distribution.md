@@ -23,7 +23,7 @@
 * Starting implementation of Add Mood, Edit Mood, Main Screen, and ListView
 * Filter implementation, and Adding Images and Colours.
 #### mdhawan
-* Layout files
+* Layout files for User Stories - US 01.02.01, US 01.03.01, US 01.04.01, US 02.03.01
 * Updating wiki - storyboards, User Interface Mockups, Sprint Review document
 #### sicong
 * Testing
