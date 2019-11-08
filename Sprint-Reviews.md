@@ -34,7 +34,7 @@ Completed Story Points: ~15
 * Demoed simple add and edit functionality
 * Planning and next distribution of work to all members
 
-Assigned Tasks
+Assigned Tasks and Assignees:
 * US 01.02.01 - Consistent emotion styling and colouring (Devon and Mahima)
 * US 01.05.01 - Mood deletion from Firebase database (Application: Devon, Scott, Cody; Firebase: Sicong, Jingchao)
 * US 04.01.01 - Chronological sorting of Mood list (Sicong, Jingchao)
@@ -62,7 +62,7 @@ Completed Story Points: ~14
 * Demoed completed user stories for Project Part 3
 * Planning and distribution of remaining testing, documentation
 
-Assigned Tasks
+Assigned Tasks and Assignees:
 * US 04.02.01 - Mood filtering (Devon)
 * Remaining Testing and Documentation for previously completed components (Sicong, Jingchao, Scott, Devon, Cody, Mahima)
 * Data Validation for Adding or Editing Mood (Scott)
