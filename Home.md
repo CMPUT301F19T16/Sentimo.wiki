@@ -12,3 +12,5 @@ Welcome to the Sentimo wiki!
 
 [Work Distribution](https://github.com/CMPUT301F19T16/Sentimo/wiki/Work-Distribution)
 
+[Sprint Review](https://github.com/CMPUT301F19T16/Sentimo/wiki/Sprint Review)
+
