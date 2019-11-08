@@ -1,51 +1,51 @@
 # Project Part 3 Sprint Review
 
-Sprint 1 (October 21 - October 28)
+Sprint #1 (October 21 - October 28)
 * Group meeting - October 23, 2019
 * Agreed upon user stories to be completed by the end of Project Part 3
 * Planning and initial distribution of work
 
 Assigned Tasks and Assignees:
-* US 01.01.01 - adding Mood with date, time, emotion, text reason, situation to the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
-* US 01.03.01 - view full details for a Mood stored in the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
-* US 01.04.01 - edit Mood details and store changes in the Firebase Database (Application : Scott, Devon, Cody; Firebase: Sicong, Jingchao)
-* US 02.03.01 - specify social situation for Mood (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
+* US 01.01.01 - Adding Mood with date, time, emotion, text reason, situation to the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
+* US 01.03.01 - View full details for a Mood stored in the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
+* US 01.04.01 - Edit Mood details and store changes in the Firebase Database (Application : Scott, Devon, Cody; Firebase: Sicong, Jingchao)
+* US 02.03.01 - Specify social situation for Mood (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * Corresponding Layout Files for assigned User Stories (Mahima)
 * Assigned Story Points: 21
 
-Sprint 1 Assessment:
+Sprint #1 Assessment:
 
 Completed:
-* Firebase add and edit work
-* Social situation and Emotion selection work
+* Firebase add and edit Mood
+* Social situation and Emotion selection
 * Initial layout files with functional infrastructure
 
 Incomplete:
 * Firebase delete and UI delete methods
-* Reason text specification
+* Reason text for Mood
 * Data Validation
 * Some Testing and Documentation of Completed Components
 
 Completed Story Points: ~15
 
 
-Sprint 2 (October 28 - November 4)
+Sprint #2 (October 28 - November 4)
 * Group meeting - October 30, 2019
 * Demoed simple add and edit functionality
 * Planning and next distribution of work to all members
 
 Assigned Tasks
-* US 01.02.01 - consistent emotion styling and colouring (Devon and Mahima)
-* US 01.05.01 - mood deletion from Firebase database (Application: Devon, Scott, Cody; Firebase: Sicong, Jingchao)
-* US 04.01.01 - chronological sorting of Mood list (Sicong, Jingchao)
-* US 04.02.01 - mood filtering (Cody, Devon, Scott)
+* US 01.02.01 - Consistent emotion styling and colouring (Devon and Mahima)
+* US 01.05.01 - Mood deletion from Firebase database (Application: Devon, Scott, Cody; Firebase: Sicong, Jingchao)
+* US 04.01.01 - Chronological sorting of Mood list (Sicong, Jingchao)
+* US 04.02.01 - Mood filtering (Cody, Devon, Scott)
 * Finalized Layout Files (Mahima)
 
 Assigned Story Points: 19
 
 Completed:
 * Consistent emotion styling and colouring
-* Mood deletion
+* Mood deletion from Firebase
 * Chronological Sorting
 * Major aesthetic improvements to application/layout files
 
@@ -55,7 +55,7 @@ Incomplete:
 
 Completed Story Points: ~14
 
-Sprint 3 (November 4 - November 8)
+Sprint #3 (November 4 - November 8)
 * Group meeting November 6, 2019
 * Demoed completed user stories for Project Part 3
 * Planning and distribution of remaining testing, documentation
@@ -71,7 +71,7 @@ Assigned Story Points: 7
 
 Completed:
 * Mood filtering
-* Testing and Documentation for Completed Deatures
+* Testing and Documentation for Completed Features
 * Final aesthetic and UI changes to completed application features 
 
 Incomplete:
