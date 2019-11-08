@@ -44,7 +44,8 @@
 [Figma Diagram](https://www.figma.com/file/P1LnJsHVoDxSaGwUrnWdXp/Sentimo?node-id=0%3A1)
 
 
-## PROJECT PART#3 (UPDATED USER INTERFACE MOCKUPS)
+## PROJECT PART#3 
+## (UPDATED USER INTERFACE MOCKUPS)
 
 [UImockups.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3823993/UImockups.pdf)
 
