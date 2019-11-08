@@ -34,6 +34,7 @@
   | **Description** | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation so that I can record and store moods to look at or share with friends.|
   | **Story points** | 3 |
   | **Risk level** | Low |
+| **Status** | Complete - Part 3 |
 
 |<h3 id="01.02.01"> | |
   | --- | --- |
