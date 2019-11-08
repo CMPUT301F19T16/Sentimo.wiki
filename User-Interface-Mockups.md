@@ -51,5 +51,3 @@ The attached pdf file contains the updated user interface mockups for Sentimo mo
 
 [ProjectPart3UIMockups.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3824312/ProjectPart3UIMockups.pdf)
 
-
-
