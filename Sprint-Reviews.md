@@ -1,6 +1,6 @@
 # Project Part 3 Sprint Review
 
-Sprint #1 (October 21 - October 28)
+### Sprint #1 (October 21 - October 28)
 * Group meeting - October 23, 2019
 * Agreed upon user stories to be completed by the end of Project Part 3
 * Planning and initial distribution of work
@@ -13,7 +13,7 @@ Assigned Tasks and Assignees:
 * Corresponding Layout Files for assigned User Stories (Mahima)
 * Assigned Story Points: 21
 
-Sprint #1 Assessment:
+### Sprint #1 Assessment:
 
 Completed:
 * Firebase add and edit Mood
@@ -43,6 +43,8 @@ Assigned Tasks
 
 Assigned Story Points: 19
 
+### Sprint #2 Assessment:
+
 Completed:
 * Consistent emotion styling and colouring
 * Mood deletion from Firebase
@@ -69,6 +71,8 @@ Assigned Tasks
 
 Assigned Story Points: 7
 
+### Sprint #3 Assessment:
+
 Completed:
 * Mood filtering
 * Testing and Documentation for Completed Features
@@ -79,4 +83,4 @@ Incomplete:
 
 Completed Story Points: 7
 
-
+Total Story Points Completed: 42 out of 
