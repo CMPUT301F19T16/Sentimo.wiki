@@ -4,7 +4,7 @@ Welcome to the Sentimo wiki!
 
 [Product Backlog](https://github.com/CMPUT301F19T16/Sentimo/wiki/Product-Backlog)
 
-[Sprint Review](https://github.com/CMPUT301F19T16/Sentimo/wiki/Sprint-Reviews)
+[Sprint Reviews](https://github.com/CMPUT301F19T16/Sentimo/wiki/Sprint-Reviews)
 
 [Storyboard](https://github.com/CMPUT301F19T16/Sentimo/wiki/Storyboard)
 
