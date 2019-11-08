@@ -18,6 +18,7 @@ Assigned Tasks:
 * Corresponding Layout Files for specified User Stories - Mahima
 
 Sprint 1 Assessment:
+
 Completed:
 * Firebase add and edit work
 * Social situation and Emotion selection work
