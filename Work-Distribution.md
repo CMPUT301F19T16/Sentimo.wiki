@@ -18,13 +18,19 @@
 ## Project Part 3 -- Half-Way Checkpoint
 #### dsavrtka
 * Testing
+* User Stories - 
 #### mdhawan
-* Testing
+* Layout files
+* Updating wiki - storyboards, User Interface Mockups, Sprint Review document
 #### sicong
 * Testing
+* Firebase Setup
 #### jingchao
 * Testing
+* Firebase Setup
 #### cmgramli
 * Testing
+* User Stories - 
 #### ssherloc
 * Testing
+* User Stories - 
