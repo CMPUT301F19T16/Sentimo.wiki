@@ -6,7 +6,7 @@ Sprint 1 (October 21 - October 28)
 * Planning and initial distribution of work
 
 Assigned Tasks:
-* US 01.01.01 - adding Mood with date, time, emotion, text reason, situation to the Firebase Database
+* US 01.01.01 - adding Mood with date, time, emotion, text reason, situation to the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * US 01.03.01 - view full details for a Mood stored in the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * US 01.04.01 - edit Mood details and store changes in the Firebase Database (Application : Scott, Devon, Cody; Firebase: Sicong, Jingchao)
 * US 02.03.01 - specify social situation for Mood (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
