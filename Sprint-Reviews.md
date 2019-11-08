@@ -83,4 +83,4 @@ Incomplete:
 
 Completed Story Points: 7
 
-Total Story Points Completed: 42 out of 
+Total Story Points Completed During Project Part 3: 42 out of 88
