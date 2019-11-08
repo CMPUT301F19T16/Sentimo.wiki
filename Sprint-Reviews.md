@@ -68,6 +68,7 @@ Assigned Tasks
 * Data Validation for Adding or Editing Mood (Scott)
 * Update UML Diagrams (Cody)
 * Finalized Layout Files (Mahima)
+* Update Storyboards and User Interface Mockups (Mahima)
 
 Assigned Story Points: 7
 
