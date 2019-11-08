@@ -77,5 +77,9 @@
 
 ***
 
-[Doc2.docx](https://github.com/CMPUT301F19T16/Sentimo/files/3817485/Doc2.docx)
+#PROJECT PART#3
+## StoryBoard Sequencing
+ The attached pdf contains the storyboards for the completed user stories.
+
+[UserStories.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3824561/UserStories.pdf)
 
