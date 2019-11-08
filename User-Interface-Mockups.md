@@ -44,7 +44,7 @@
 [Figma Diagram](https://www.figma.com/file/P1LnJsHVoDxSaGwUrnWdXp/Sentimo?node-id=0%3A1)
 
 
-## PROJECT PART#3 
+### PROJECT PART#3 
 ## (UPDATED USER INTERFACE MOCKUPS)
 
 The attached pdf file contains the updated user interface mockups for Sentimo mood tracker app. 
