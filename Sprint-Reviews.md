@@ -4,6 +4,7 @@ Sprint 1 (October 21 - October 28)
 * Group meeting - October 23, 2019
 * Agreed upon user stories to be completed by the end of Project Part 3
 * Planning and initial distribution of work
+
 Assigned Tasks:
 * US 01.01.01 - adding Mood with date, time, emotion, text reason, situation to the Firebase Database
 * US 01.03.01 - view full details for a Mood stored in the Firebase Database (Application: Scott, Devon, Cody; Firebase: Sicong, Jingchao)
