@@ -84,6 +84,7 @@
   | **Description** | As a participant, I want to express the reason why for a mood event using a photograph so that I can capture visual elements relating to the mood event.|
   | **Story points** | 7|
   | **Risk level** | Medium |
+| **Status** | Incomplete |
 
 |<h3 id="02.03.01"> | |
   | --- | --- |
