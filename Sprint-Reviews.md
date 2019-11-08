@@ -24,7 +24,7 @@ Incomplete:
 * Firebase delete and UI delete methods
 * Reason text specification
 * Data Validation
-* Partial documentation and testing
+* Some Testing and Documentation of Completed Components
 
 Completed Story Points: ~15
 
@@ -44,22 +44,39 @@ Assigned Tasks
 Assigned Story Points: 19
 
 Completed:
+* Consistent emotion styling and colouring
+* Mood deletion
+* Chronological Sorting
+* Major aesthetic improvements to application/layout files
 
 Incomplete:
-Mood Filtering
-Full Testing and Documentation of Components
+* Mood Filtering
+* Some Testing and Documentation of Completed Components
 
-Completed Story Points: ~15
+Completed Story Points: ~14
 
 Sprint 3 (November 4 - November 8)
 * Group meeting November 6, 2019
 * Demoed completed user stories for Project Part 3
 * Planning and distribution of remaining testing, documentation
 
+Assigned Tasks
+* US 04.02.01 - Mood filtering (Devon)
+* Remaining Testing and Documentation for previously completed components (Sicong, Jingchao, Scott, Devon, Cody, Mahima)
+* Data Validation for Adding or Editing Mood (Scott)
+* Update UML Diagrams (Cody)
+* Finalized Layout Files (Mahima)
 
-The attached pdf file contains sprint review over 3 weeks.
+Assigned Story Points: 7
 
+Completed:
+* Mood filtering
+* Testing and Documentation for Completed Deatures
+* Final aesthetic and UI changes to completed application features 
 
-[PP3Sprints.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3824759/PP3Sprints.pdf)
+Incomplete:
+* None
+
+Completed Story Points: 7
 
 
