@@ -77,7 +77,7 @@
 
 ***
 
-# PROJECT PART#3
+#  PROJECT PART#3
 ## StoryBoard Sequencing
  The attached pdf contains the storyboards for the completed user stories.
 
