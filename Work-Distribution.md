@@ -19,9 +19,7 @@
 #### dsavrtka
 * Testing - Emotion and MoodList
 * Documentation
-* User Stories - 
-** US 01.02.01
-** US 04.02.01
+* User Stories - US 01.02.01, US 04.02.01
 * Starting implementation of Add Mood, Edit Mood, Main Screen, and ListView
 * Filter implementation, and Adding Images and Colours.
 #### mdhawan
@@ -29,13 +27,15 @@
 * Updating wiki - storyboards, User Interface Mockups, Sprint Review document
 #### sicong
 * Testing
+* User Stories - US 01.01.01, US 01.03.01, US 01.04.01, US 01.05.01, US 04.01.01
 * Firebase Setup
 #### jingchao
 * Testing
+* User Stories - US 01.01.01, US 01.03.01, US 01.04.01, US 01.05.01, US 04.01.01
 * Firebase Setup
 #### cmgramli
 * Testing
-* User Stories - 
+* User Stories - US 01.01.01, US 01.03.01, US 01.05.01
 * Updating UML
 #### ssherloc
 * Testing - ChangeMoodFragment Intent Testing
