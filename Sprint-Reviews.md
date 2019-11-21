@@ -86,7 +86,7 @@ Completed Story Points: 7
 
 Total Story Points Completed During Project Part 3: 42 out of 88
 
-# Project Part 3 Sprint Review
+# Project Part 4 Sprint Review
 
 ### Sprint #4 (November 9 - November 16)
 
@@ -102,7 +102,7 @@ Assigned Story Points: 27
 
 Completed:
 * User login/password
-* Location for Mood
+* US 06.01.01 - Location for Mood
 
 Incomplete:
 * Photo Reason for Mood (partial)
@@ -110,8 +110,21 @@ Incomplete:
 
 Completed Story Points: 20
 
+### Sprint #5 (November 20 - November 24)
 
-NEXT SPRINT
-PHOTO STUFF - SCOTT AND MAHIMA
-FOLLOWING AND SHARING - SICONG, JOINGCHAO, CODY(APP)
-MAP VIEW - DEVON
+Assigned Tasks and Assignees:
+* US 02.02.01 - Photo reason for Mood (Application: Mahima, Scott)
+* US 05.01.01 - Friend mood following (Firebase: Sicong, Jingchao; App: Cody)
+* US 05.02.01 - Mood sharing (Firebase: Sicong, Jingchao; App: Cody)
+* US 05.03.01 - Friend recent moods list (Firebase: Sicong, Jingchao; App: Cody)
+* US 06.02.01 - Map for user mood history (Devon)
+
+Assigned Story Points: 18
+
+### Sprint #4 Assessment:
+
+Completed:
+
+Incomplete:
+
+Completed Story Points: ??
