@@ -86,17 +86,29 @@ Completed Story Points: 7
 
 Total Story Points Completed During Project Part 3: 42 out of 88
 
+# Project Part 3 Sprint Review
+
 ### Sprint #4 (November 9 - November 16)
 
 Assigned Tasks and Assignees:
 * US 02.02.01 - Photo reason for Mood (Application: Mahima)
-* US 03.01.01 - User login/password (Application: Scott; Firebase: Jingchao, Sicong, Cody)
+* US 03.01.01 - User login/password (Application: Scott, Cody; Firebase: Jingchao, Sicong)
 * US 06.01.01 - Location for Mood (Scott)
 * US 06.02.01 - Map for user mood history (Devon)
 
 Assigned Story Points: 27
 
-INSERT ASSESSMENT
+### Sprint #4 Assessment:
+
+Completed:
+* User login/password
+* Location for Mood
+
+Incomplete:
+* Photo Reason for Mood (partial)
+* Map for User Mood History (partial)
+
+Completed Story Points: 20
 
 
 NEXT SPRINT
