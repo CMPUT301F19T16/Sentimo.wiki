@@ -110,21 +110,48 @@ Incomplete:
 
 Completed Story Points: 20
 
-### Sprint #5 (November 20 - November 24)
+### Sprint #5 (November 20 - November 25)
 
 Assigned Tasks and Assignees:
 * US 02.02.01 - Photo reason for Mood (Application: Mahima, Scott)
-* US 05.01.01 - Friend mood following (Firebase: Sicong, Jingchao; App: Cody)
+* US 05.01.01 - Friend mood following (Firebase: Sicong, Jingchao; App: Cody, Scott)
 * US 05.02.01 - Mood sharing (Firebase: Sicong, Jingchao; App: Cody)
-* US 05.03.01 - Friend recent moods list (Firebase: Sicong, Jingchao; App: Cody)
+* US 05.03.01 - Friend recent moods list (Firebase: Sicong, Jingchao; App: Cody, Scott)
 * US 06.02.01 - Map for user mood history (Devon)
+* US 06.03.01 - Map for friends most recent mood (Devon)
 
 Assigned Story Points: 18
 
 ### Sprint #5 Assessment:
 
 Completed:
+* US 02.02.01 - Photo reason for Mood
+* US 05.01.01 - Friend mood following
+* US 05.02.01 - Mood sharing
+* US 05.03.01 - Friend recent moods list
+* US 06.02.01 - Map for user mood history
+* US 06.03.01 - Map for friends most recent mood
+
+Incomplete:
+Friend recent mood list sorting order
+Signout button for app
+
+Completed Story Points: 16
+### Sprint #6 (November 26 - November 29)
+
+Assigned Tasks and Assignees:
+* US 01.01.01 - Friend recent mood list sorting order (Cody)
+* US 03.01.01 - Signout button for app (???)
+NEED MORE
+
+Assigned Story Points: ??
+
+### Sprint #6 Assessment:
+
+Completed:
+
 
 Incomplete:
 
-Completed Story Points: ??
+
+Completed Story Points: 
