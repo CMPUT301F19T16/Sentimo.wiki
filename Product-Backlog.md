@@ -84,7 +84,7 @@
   | **Description** | As a participant, I want to express the reason why for a mood event using a photograph so that I can capture visual elements relating to the mood event.|
   | **Story points** | 7|
   | **Risk level** | Medium |
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
 
 |<h3 id="02.03.01"> | |
   | --- | --- |
@@ -102,7 +102,7 @@
   | **Description** | As a user, I want a profile with a unique username so that I can maintain personal data and keep it private.|
   | **Story points** | 8|
   | **Risk level** | High|
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
 
 ### Mood History
 
@@ -130,7 +130,7 @@
   | **Description** | As a participant, I want to ask another participant to follow their most recent mood event so that I can know the most recent mood event with their permissions.|
   | **Story points** | 3 |
   | **Risk level** | Low |
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
 
 |<h3 id="05.02.01"> | |
   | --- | --- |
@@ -138,7 +138,7 @@
   | **Description** | As a participant, I want to grant another participant permission to follow my most recent mood event so that I can share my mood events with other participants.|
   | **Story points** | 3 |
   | **Risk level** | Low |
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
 
 |<h3 id="05.03.01"> | |
   | --- | --- |
@@ -146,7 +146,7 @@
   | **Description** | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) so that I can keep track of other participants' mood events easily.|
   | **Story points** | 5 |
   | **Risk level** | Medium |
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
 
 ### Geolocation and Maps
 
@@ -156,7 +156,7 @@
   | **Description** | As a participant, I want to optionally attach my current location to a mood event so that I can know where I am having a specific mood event.|
   | **Story points** | 7 |
   | **Risk level** | High |
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
 
 |<h3 id="06.02.01"> | |
   | --- | --- |
@@ -164,7 +164,7 @@
   | **Description** | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) so that I can easily keep track of my mood events at different locations.|
   | **Story points** | 5 |
   | **Risk level** | Medium|
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
 
 |<h3 id="06.03.01"> | |
   | --- | --- |
@@ -172,4 +172,4 @@
   | **Description** | As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) so that I can easily keep track of other participants' mood events at different locations.|
   | **Story points** | 8 |
   | **Risk level** | Medium |
-| **Status** | Incomplete |
+| **Status** | Complete - Part 4 |
