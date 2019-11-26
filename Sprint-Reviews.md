@@ -142,6 +142,7 @@ Completed Story Points: 16
 Assigned Tasks and Assignees:
 * US 01.01.01 - Friend recent mood list sorting order (Cody)
 * US 03.01.01 - Signout button for app (???)
+Update Layout Files to have Uniform Aesthetic across app (Mahima)
 Testing and Documentation for Previously Implemented Features (Cody, Devon, Jingchao, Mahima, Scott, Sicong)
 
 Assigned Story Points: ??
