@@ -133,8 +133,8 @@ Completed:
 * US 06.03.01 - Map for friends most recent mood
 
 Incomplete:
-Friend recent mood list sorting order
-Signout button for app
+* Friend recent mood list sorting order
+* Signout button for app
 
 Completed Story Points: 16
 ### Sprint #6 (November 26 - November 29)
