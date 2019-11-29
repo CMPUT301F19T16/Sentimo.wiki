@@ -51,3 +51,9 @@ The attached pdf file contains the updated user interface mockups for Sentimo mo
 
 [ProjectPart3UIMockups.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3824312/ProjectPart3UIMockups.pdf)
 
+# PROJECT PART#4
+## (UPDATED USER INTERFACE MOCKUPS)
+
+The attached pdf file contains the updated user interface mockups for Sentimo mood tracker app. 
+[UserInterfacePP#4.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3905365/UserInterfacePP.4.pdf)
+
