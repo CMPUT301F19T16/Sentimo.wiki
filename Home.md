@@ -14,4 +14,6 @@ Welcome to the Sentimo wiki!
 
 [Work Distribution](https://github.com/CMPUT301F19T16/Sentimo/wiki/Work-Distribution)
 
+[Bonus Requirements](https://github.com/CMPUT301F19T16/Sentimo/wiki/Bonus-Requirements)
+
 
