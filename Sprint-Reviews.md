@@ -175,3 +175,5 @@ Incomplete:
 Completed Story Points: 5
 
 Total Story Points Completed During Project Part 4: 46 out of 88
+
+Total Completed Story Points: 88 out of 88
