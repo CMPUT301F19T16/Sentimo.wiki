@@ -49,7 +49,7 @@
 * Testing for User Stories worked on
 * Documentation
 #### mdhawan
-* Layout file creating or enhancement for all User Stories
+* Layout file creation or enhancement for all User Stories
 * User Stories - US 01.02.01, US 02.02.01
 * Testing for User Stories worked on
 * Updated Wiki - Storyboards, User Interface Mockups, Sprint Review document
