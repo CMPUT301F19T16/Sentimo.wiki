@@ -152,16 +152,26 @@ Assigned Tasks and Assignees:
 * Update UI Mockups and Storyboards (Mahima)
 * Update Product Backlog and Glossary (Scott)
 
-Assigned Story Points: ??
+Assigned Story Points: 5
 
 ### Sprint #6 Assessment:
 
 Completed:
-
+* US 01.01.01 - Friend recent mood list sorting order
+* US 03.01.01 - Logout button for MainActivity
+* Update Time Entry and Validation
+* Update Layout Files to have Uniform Aesthetic across app
+* Testing and Documentation for Previously Implemented Features
+* Review and Solve Issues on GitHub
+* Add Refresh Button to FriendActivity
+* Add Reset Email Button to LoginActivity
+* Update UML Diagram
+* Update UI Mockups and Storyboards
+* Update Product Backlog and Glossary
 
 Incomplete:
+* None
 
-
-Completed Story Points: 
+Completed Story Points: 5
 
 Total Story Points Completed During Project Part 4: 46 out of 88
