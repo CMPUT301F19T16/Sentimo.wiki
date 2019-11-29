@@ -41,3 +41,31 @@
 * Testing - ChangeMoodFragment Intent Testing
 * User Stories - US 01.03.01, US 01.04.01, US 02.03.01
 * Updating Product Backlog
+
+
+## Project Part 4 -- Final Checkpoint
+#### dsavrtka
+* User Stories - US 06.01.01, US 06.02.01, US 06.03.01
+* Testing for User Stories worked on
+* Documentation
+#### mdhawan
+* Layout file creating or enhancement for all User Stories
+* User Stories - US 01.02.01, US 02.02.01
+* Testing for User Stories worked on
+* Updated Wiki - Storyboards, User Interface Mockups, Sprint Review document
+#### sicong
+* User Stories - US 03.01.01, US 05.01.01, US 05.02.01
+* Testing for User Stories Worked On
+* Firebase Database Refinements and Updates
+#### jingchao
+* User Stories - US 03.01.01, US 05.01.01, US 05.02.01, 05.03.01
+* Testing for User Stories Worked On
+* Firebase Database Refinements and Updates
+#### cmgramli
+* User Stories - US 01.01.01, US 01.04.01, US 03.01.01
+* Testing for User Stories Worked On
+* Updating Wiki - UML Diagrams
+#### ssherloc
+* User Stories - US 02.02.01, US 05.01.01, US 05.02.01, 05.03.01, US 06.01.01
+* Testing for User Stories worked on
+* Updating Wiki - Product Backlog and Glossary
