@@ -1,4 +1,4 @@
-##Bonus Features implemented(not specified as a user story)
+## Bonus Features implemented(not specified as a user story)
 
 1) Forgot password button on the login screen
 2) **Sign-up screen 
