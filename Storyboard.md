@@ -83,3 +83,9 @@
 
 [UserStories.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3824561/UserStories.pdf)
 
+#  PROJECT PART#4
+## StoryBoard Sequencing
+ The attached pdf contains the storyboards for the completed user stories for project part#4.
+[ProjectPart4StoryBoards.pdf](https://github.com/CMPUT301F19T16/Sentimo/files/3905903/ProjectPart4StoryBoards.pdf)
+
+
