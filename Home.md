@@ -14,6 +14,6 @@ Welcome to the Sentimo wiki!
 
 [Work Distribution](https://github.com/CMPUT301F19T16/Sentimo/wiki/Work-Distribution)
 
-[Bonus Features for Sentimo Mood tracker app](https://github.com/CMPUT301F19T16/Sentimo/wiki/Bonus-Features-for-Sentimo-Mood-tracker-app)
+[Bonus Features](https://github.com/CMPUT301F19T16/Sentimo/wiki/Bonus-Features)
 
 
